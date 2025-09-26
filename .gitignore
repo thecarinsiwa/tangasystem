@@ -1,0 +1,166 @@
+# Fichiers de configuration sensibles
+config/database.php
+config/config.php
+
+# Fichiers de logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Fichiers de cache
+cache/
+*.cache
+
+# Fichiers d'upload
+uploads/*
+!uploads/.gitkeep
+
+# Fichiers de session
+sessions/
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+
+# Fichiers d'environnement
+.env
+.env.local
+.env.production
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers de dépendances
+vendor/
+node_modules/
+
+# Fichiers de test
+tests/
+test/
+
+# Fichiers de documentation générés
+docs/generated/
+
+# Fichiers de configuration locale
+config/local.php
+config/local/
+
+# Fichiers de base de données
+*.sql
+*.db
+*.sqlite
+
+# Fichiers de cache PHP
+*.php.cache
+opcache/
+
+# Fichiers de logs d'erreurs
+error.log
+access.log
+
+# Fichiers de configuration Apache/Nginx
+.htaccess.local
+nginx.conf.local
+
+# Fichiers de configuration Docker
+docker-compose.override.yml
+Dockerfile.local
+
+# Fichiers de configuration de déploiement
+deploy/
+deployment/
+
+# Fichiers de configuration de base de données
+database/local/
+database/backup/
+
+# Fichiers de configuration de serveur
+server/
+apache/
+nginx/
+
+# Fichiers de configuration de sécurité
+security/
+ssl/
+certificates/
+
+# Fichiers de configuration de monitoring
+monitoring/
+logs/access/
+logs/error/
+
+# Fichiers de configuration de backup
+backup/
+backups/
+
+# Fichiers de configuration de test
+test-config/
+testing/
+
+# Fichiers de configuration de développement
+dev/
+development/
+
+# Fichiers de configuration de production
+prod/
+production/
+
+# Fichiers de configuration de staging
+staging/
+stage/
+
+# Fichiers de configuration de CI/CD
+ci/
+cd/
+.github/workflows/local/
+
+# Fichiers de configuration de base de données de test
+database/test/
+database/testing/
+
+# Fichiers de configuration de base de données de développement
+database/dev/
+database/development/
+
+# Fichiers de configuration de base de données de production
+database/prod/
+database/production/
+
+# Fichiers de configuration de base de données de staging
+database/staging/
+database/stage/
+
+# Fichiers de configuration de base de données de backup
+database/backup/
+database/backups/
+
+# Fichiers de configuration de base de données de test
+database/test/
+database/testing/
+
+# Fichiers de configuration de base de données de développement
+database/dev/
+database/development/
+
+# Fichiers de configuration de base de données de production
+database/prod/
+database/production/
+
+# Fichiers de configuration de base de données de staging
+database/staging/
+database/stage/
+
+# Fichiers de configuration de base de données de backup
+database/backup/
+database/backups/
